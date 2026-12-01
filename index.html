@@ -116,13 +116,44 @@ footer{background:#fff;border-top:1px solid var(--line);color:#000;padding:44px 
 .js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}.js .rv.in{opacity:1;transform:none}
 @media(min-width:1100px){body{font-size:18.5px}.w{max-width:1260px;padding:0 32px}.hero{padding:170px 0 140px}.hero .w{gap:80px}.hero p.l{font-size:22px;max-width:560px}.chat{padding:34px}.m{font-size:18.5px}section{padding:124px 0}.les .c{padding:42px 38px 38px}.les h3{font-size:30px}.g3{gap:30px}}
 @media(max-width:520px){.eye{font-size:11px;letter-spacing:.08em;padding:6px 13px;white-space:nowrap}.btn{padding:13px 26px}}
+.alt{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pbs{display:grid;gap:16px}
+.pb{display:grid;grid-template-columns:1fr 1.25fr;gap:28px;align-items:center;background:#fff;border:1.5px solid #e0e0e0;border-radius:22px;padding:26px 30px;transition:.25s}
+.pb:hover{border-color:#000;box-shadow:8px 8px 0 #ededed}
+.pb .q{font-family:var(--serif);font-style:italic;font-size:22px;line-height:1.35;margin:0;color:#000;padding-left:18px;border-left:4px solid var(--blue)}
+.pb .a{margin:0;color:#000;font-size:17px}
+.sn{font-style:normal;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;border:1px solid #d6d6d6;border-radius:99px;padding:2px 10px;white-space:nowrap}
+@media(max-width:760px){.pb{grid-template-columns:1fr;gap:14px;padding:22px}}
+.demo{max-width:680px;background:#fff;border:1.5px solid #000;border-radius:24px;padding:26px;box-shadow:10px 10px 0 #ededed}
+.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.dd{display:flex;gap:6px}.dd i{width:28px;height:5px;border-radius:5px;background:#e4e4e4}.dd i.on{background:var(--blue)}
+.dq{font-weight:600;font-size:18px;margin:0 0 12px}
+.ds{display:flex;align-items:center;gap:12px;border:1.5px solid #000;border-radius:16px;padding:12px 14px;margin-bottom:14px;font-family:var(--serif);font-size:21px;line-height:1.35}
+.ds span{flex:1}.dp{width:42px;height:42px;flex:none;border-radius:50%;background:#fff;border:2px solid var(--blue);cursor:pointer;font-size:15px;padding:0 0 0 3px;color:#000}
+.do{display:block;width:100%;text-align:left;padding:13px 16px;margin-bottom:10px;border-radius:14px;background:#fff;border:1.5px solid #d6d6d6;color:#000;font:inherit;font-size:17px;cursor:pointer;transition:.15s}
+.do:hover:not([disabled]){border-color:#000}.do.ok{border:2px solid var(--blue)}.do.ok:before{content:"✓ ";color:var(--blue);font-weight:700}.do.no{border:2px solid #000}.do.no:before{content:"✕ ";font-weight:700}
+.df{min-height:26px;margin:4px 0 10px;font-weight:600}
+.dn{font:inherit;cursor:pointer;display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;font-size:17px;background:#fff;color:#000;border:2px solid #000;box-shadow:0 5px 0 var(--blue);text-decoration:none;margin:4px 10px 0 0}
+.dn:hover{transform:translateY(3px);box-shadow:0 2px 0 var(--blue)}.dn.g{border:1.5px solid #cfcfcf;box-shadow:none}
+.dr{text-align:center}.dr .big{font-family:var(--serif);font-size:56px;line-height:1.1;margin:6px 0}
+.fm{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.fm .c{padding:28px 26px}.fm .c h3{font-size:21px}.fn{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:2px solid var(--blue);font-weight:700;font-size:15px;margin-bottom:14px}
+.soonrow{margin:26px 0 0;color:#000}.chipx{display:inline-block;border:1px solid #cfcfcf;border-radius:99px;padding:4px 14px;margin:4px 6px 0 0;font-size:15px}
+.rm{list-style:none;margin:0;padding:0;counter-reset:r;max-width:780px}
+.rm li{counter-increment:r;position:relative;padding:0 0 26px 62px}
+.rm li:before{content:counter(r);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;border:2px solid #cfcfcf;display:grid;place-items:center;font-weight:700;font-family:var(--serif);font-size:18px;background:#fff}
+.rm li:after{content:"";position:absolute;left:20px;top:46px;bottom:4px;width:2px;background:#e4e4e4}.rm li:last-child:after{display:none}
+.rm li.hl:before{border-color:var(--blue)}
+.rm b{font-size:20px;margin-right:8px}.rm p{margin:4px 0 0;color:#000}
+.nh{font-style:normal;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;border:1.5px solid var(--blue);border-radius:99px;padding:2px 10px;white-space:nowrap}
+.two{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}.two .demo{max-width:none;width:100%}@media(max-width:900px){.two{grid-template-columns:1fr;gap:32px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <header id="hd"><div class="w">
 <a class="logo" href="#"><i>N</i>NSEI</a>
-<nav><a class="h" href="#lessons">Journeys</a><a class="h" href="#learn">Workplace English</a><a class="h" href="#faq">FAQ</a><a class="btn r" href="https://chat.whatsapp.com/B8TSI3IGWoi1GvJgkUjdgz">Join Now</a></nav>
+<nav><a class="h" href="#try">Try it</a><a class="h" href="#lessons">Journeys</a><a class="h" href="#roadmap">Roadmap</a><a class="h" href="#faq">FAQ</a><a class="btn r" href="https://chat.whatsapp.com/B8TSI3IGWoi1GvJgkUjdgz">Join Now</a></nav>
 </div></header>
 
 <main>
@@ -131,7 +162,7 @@ footer{background:#fff;border-top:1px solid var(--line);color:#000;padding:44px 
 <span class="eye">Nursing Spoken English Institute</span>
 <h1>Going abroad as a nurse? <em>Speak with confidence.</em></h1>
 <p class="l">বিদেশে নার্সিং করতে চান? রোগী, ডাক্তার ও ইন্টারভিউয়ে আত্মবিশ্বাসের সাথে ইংরেজিতে কথা বলুন। হাসপাতালের বাস্তব ইংরেজি, সহজ বাংলায়।</p>
-<div class="b"><a class="btn r" href="#lessons">Start Your Journey →</a><a class="btn o" href="https://chat.whatsapp.com/B8TSI3IGWoi1GvJgkUjdgz">Join the Community</a></div>
+<div class="b"><a class="btn r" href="#lessons">Start Your Journey →</a><a class="btn o" href="#try">Try a 2-minute sample</a></div>
 <svg class="ecg" width="320" height="50" viewBox="0 0 320 50" fill="none" aria-hidden="true"><path d="M0 28h70l12-22 16 40 14-30 10 12h198" stroke="#19c28b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </div>
 <div class="vis" aria-label="Sample conversation">
@@ -148,51 +179,74 @@ footer{background:#fff;border-top:1px solid var(--line);color:#000;padding:44px 
 
 <div class="trust"><div class="w"><span class="ti">✓</span><p><b>আমরা শুধু Spoken English শেখাই।</b> আমরা কোনো রিক্রুটমেন্ট এজেন্সি নই। চাকরি বা ভিসার প্রতিশ্রুতি দিই না, আর চাকরির নামে কারও কাছে টাকাও চাই না।</p></div></div>
 
-<section id="lessons" style="padding-bottom:40px"><div class="w">
+<section id="try"><div class="w two">
+<div>
+<p class="k rv">Try it now</p>
+<h2 class="rv">২ মিনিটে চেখে দেখুন</h2>
+<p class="sub rv" style="margin-bottom:0">তিনটি ছোট প্রশ্ন, প্রতিটিতে ইংরেজি শব্দ বাজে। কোনো সাইন-আপ লাগবে না। লেসনগুলো ঠিক এভাবেই কাজ করে, শুধু আরও ধাপসহ।</p>
+</div>
+<div class="demo rv" id="demo"></div>
+</div></section>
+
+<section id="problems" class="alt"><div class="w">
+<p class="k rv">Problems we solve</p>
+<h2 class="rv">আপনার সমস্যা, আমাদের সমাধান</h2>
+<p class="sub rv">নার্সদের ইংরেজি বলা নিয়ে গবেষণায় যে সমস্যাগুলো বারবার এসেছে, সেগুলো সামনে রেখে আমরা লেসন সাজাচ্ছি।</p>
+<div class="pbs">
+<div class="pb rv"><p class="q">“ভুল বললে লোকে কী ভাববে?”</p><p class="a">নিজের ফোনে, একা ও নিরাপদে অনুশীলন। ভুল হলে শুধু আবার চেষ্টা। বাংলা অর্থ সবসময় পাশে।</p></div>
+<div class="pb rv"><p class="q">“বই থেকে মুখস্থ করি, কিন্তু রোগীর সামনে মনে পড়ে না”</p><p class="a">হাসপাতালের বাস্তব পরিস্থিতি থেকে বাক্য। শুনে, সাজিয়ে ও জোরে বলে অনুশীলন।</p></div>
+<div class="pb rv"><p class="q">“আমার উচ্চারণ কি বোঝা যাবে?”</p><p class="a">Sound Lab: বাংলাভাষীদের পরিচিত সমস্যা (v ও f, s ও sh, দীর্ঘ ও হ্রস্ব স্বর) নার্সিংয়ের শব্দ দিয়ে অনুশীলন। <em class="sn">Soon</em></p></div>
+<div class="pb rv"><p class="q">“ওরা দ্রুত ও অন্য টানে কথা বলে, আমি বুঝতে পারি না”</p><p class="a">Listening Lab: ধীর থেকে দ্রুত, নানা accent-এ শোনার অনুশীলন। <em class="sn">Soon</em></p></div>
+<div class="pb rv"><p class="q">“না বুঝলে কীভাবে জিজ্ঞেস করব?”</p><p class="a">“Could you repeat that?” নামে আলাদা লেসন, ধাপ ১-এর সপ্তম লেসনে। <em class="sn">Soon</em></p></div>
+</div></div></section>
+
+<section id="lessons"><div class="w">
 <p class="k rv">Choose your path</p>
 <h2 class="rv">আপনি এখন কোথায়?</h2>
 <p class="sub rv">আপনার ধাপ বেছে নিন। তিনটি পথই আপনাকে বিদেশের কর্মক্ষেত্রের জন্য আত্মবিশ্বাসী করে তোলে। একটি লেসন শেষ করলে পরেরটি খুলে যায়।</p>
 <div class="g3 les">
-<div class="c rv t1"><div class="tp"></div><span class="lab">Stage 1 · 10 Lessons</span><h3>Hospital English</h3><p>নার্সিং স্টুডেন্ট ও নতুনদের জন্য। ক্লাস ও ক্লিনিক্যাল ডিউটির ইংরেজি, রোগীর অভ্যর্থনা থেকে Final Shift পর্যন্ত।</p><ol class="ll"><li class="on"><a href="learn.html#student">Welcome the Patient</a></li><li class="on"><a href="learn.html#student">Introducing Myself &amp; My Role</a></li><li class="on"><a href="learn.html#student">Body Parts &amp; Where It Hurts</a></li><li class="soon"><span>Asking About Pain</span><em>Soon</em></li><li class="soon"><span>Taking Vital Signs</span><em>Soon</em></li><li class="soon"><span>Hospital Places &amp; Directions</span><em>Soon</em></li><li class="soon"><span>Understanding Instructions from Seniors</span><em>Soon</em></li><li class="soon"><span>Basic Patient Care</span><em>Soon</em></li><li class="soon"><span>Medication Basics</span><em>Soon</em></li><li class="soon"><span>Final Shift</span><em>Soon</em></li></ol><br><a class="t" href="learn.html#student">Begin Journey →</a></div>
-<div class="c rv t2"><div class="tp"></div><span class="lab">Stage 2 · 12 Lessons</span><h3>Clinical Communication</h3><p>রেজিস্টার্ড নার্সদের জন্য। রোগী, ডাক্তার ও পরিবারের সাথে পেশাদার ইংরেজিতে কথা বলুন।</p><ol class="ll"><li class="soon"><span>Admitting a Patient</span><em>Soon</em></li><li class="soon"><span>Medical History &amp; Allergies</span><em>Soon</em></li><li class="soon"><span>Explaining a Procedure</span><em>Soon</em></li><li class="soon"><span>Medication Instructions</span><em>Soon</em></li><li class="soon"><span>Calming an Anxious Patient</span><em>Soon</em></li><li class="soon"><span>Talking to the Patient’s Family</span><em>Soon</em></li><li class="soon"><span>Reporting to the Doctor</span><em>Soon</em></li><li class="soon"><span>Shift Handover</span><em>Soon</em></li><li class="soon"><span>Emergency Phrases</span><em>Soon</em></li><li class="soon"><span>Discharge Instructions</span><em>Soon</em></li><li class="soon"><span>Complaints &amp; Refusals</span><em>Soon</em></li><li class="soon"><span>Phone Calls &amp; Messages</span><em>Soon</em></li></ol><br><a class="t" href="learn.html#nurse">View Journey →</a></div>
-<div class="c rv t3"><div class="tp"></div><span class="lab">Stage 3 · 10 Lessons</span><h3>Abroad-Ready English</h3><p>বিদেশে কাজের জন্য। ইন্টারভিউ, accent বোঝা ও কর্মক্ষেত্রের কথোপকথনের ইংরেজি।</p><ol class="ll"><li class="soon"><span>Introducing Yourself Professionally</span><em>Soon</em></li><li class="soon"><span>Talking About Your Experience</span><em>Soon</em></li><li class="soon"><span>Strengths &amp; Weaknesses</span><em>Soon</em></li><li class="soon"><span>Common Interview Questions</span><em>Soon</em></li><li class="soon"><span>“What Would You Do If…?”</span><em>Soon</em></li><li class="soon"><span>Understanding Different Accents</span><em>Soon</em></li><li class="soon"><span>Workplace Talk with Colleagues</span><em>Soon</em></li><li class="soon"><span>Speaking Politely to Patients</span><em>Soon</em></li><li class="soon"><span>“Could You Repeat That?”</span><em>Soon</em></li><li class="soon"><span>Mock Interview</span><em>Soon</em></li></ol><br><a class="t" href="learn.html#abroad">View Journey →</a></div>
+<div class="c rv t1"><div class="tp"></div><span class="lab">Stage 1 · 10 Lessons</span><h3>Hospital English</h3><p>নার্সিং স্টুডেন্ট ও নতুনদের জন্য। রোগীর অভ্যর্থনা থেকে Final Shift পর্যন্ত।</p><ol class="ll"><li class="on"><a href="learn.html#student">Welcome the Patient</a></li><li class="on"><a href="learn.html#student">Introducing Myself &amp; My Role</a></li><li class="on"><a href="learn.html#student">Body Parts &amp; Where It Hurts</a></li><li class="soon"><span>Asking About Pain</span><em>Soon</em></li><li class="soon"><span>Taking Vital Signs</span><em>Soon</em></li><li class="soon"><span>Hospital Places &amp; Directions</span><em>Soon</em></li><li class="soon"><span>“Could You Repeat That?”</span><em>Soon</em></li><li class="soon"><span>Understanding Instructions from Seniors</span><em>Soon</em></li><li class="soon"><span>Basic Patient Care</span><em>Soon</em></li><li class="soon"><span>Final Shift</span><em>Soon</em></li></ol><br><a class="t" href="learn.html#student">Begin Journey →</a></div>
+<div class="c rv t2"><div class="tp"></div><span class="lab">Stage 2 · 12 Lessons</span><h3>Clinical Communication</h3><p>রেজিস্টার্ড নার্সদের জন্য। রোগী, ডাক্তার ও পরিবারের সাথে পেশাদার ইংরেজিতে কথা বলুন।</p><ol class="ll"><li class="soon"><span>Admitting a Patient &amp; History</span><em>Soon</em></li><li class="soon"><span>Giving Medication</span><em>Soon</em></li><li class="soon"><span>Explaining a Procedure</span><em>Soon</em></li><li class="soon"><span>Educating Patients</span><em>Soon</em></li><li class="soon"><span>Calming an Anxious Patient</span><em>Soon</em></li><li class="soon"><span>Talking to the Patient’s Family</span><em>Soon</em></li><li class="soon"><span>Reporting to the Doctor</span><em>Soon</em></li><li class="soon"><span>Shift Handover</span><em>Soon</em></li><li class="soon"><span>Phone Calls &amp; Messages</span><em>Soon</em></li><li class="soon"><span>Emergency Phrases</span><em>Soon</em></li><li class="soon"><span>Difficult Situations</span><em>Soon</em></li><li class="soon"><span>Discharge Instructions</span><em>Soon</em></li></ol><br><a class="t" href="learn.html#nurse">View Journey →</a></div>
+<div class="c rv t3"><div class="tp"></div><span class="lab">Stage 3 · 10 Lessons</span><h3>Abroad-Ready English</h3><p>বিদেশে কাজের জন্য। ইন্টারভিউ, accent বোঝা ও কর্মক্ষেত্রের কথোপকথনের ইংরেজি।</p><ol class="ll"><li class="soon"><span>Introducing Yourself Professionally</span><em>Soon</em></li><li class="soon"><span>Talking About Your Experience</span><em>Soon</em></li><li class="soon"><span>Strengths &amp; Weaknesses</span><em>Soon</em></li><li class="soon"><span>Common Interview Questions</span><em>Soon</em></li><li class="soon"><span>“What Would You Do If…?”</span><em>Soon</em></li><li class="soon"><span>Understanding Different Accents</span><em>Soon</em></li><li class="soon"><span>Workplace Talk with Colleagues</span><em>Soon</em></li><li class="soon"><span>Speaking Politely &amp; Respectfully</span><em>Soon</em></li><li class="soon"><span>Asking for Help in Team Meetings</span><em>Soon</em></li><li class="soon"><span>Mock Interview</span><em>Soon</em></li></ol><br><a class="t" href="learn.html#abroad">View Journey →</a></div>
 </div></div></section>
 
-<div class="mq" aria-hidden="true"><div><span>Patient Care</span><span>Ward English</span><span>Shift Handover</span><span>Interview Ready</span><span>Confident Speaking</span><span>Patient Care</span><span>Ward English</span><span>Shift Handover</span><span>Interview Ready</span><span>Confident Speaking</span></div></div>
+<section id="format"><div class="w">
+<p class="k rv">Inside every lesson</p>
+<h2 class="rv">প্রতিটি লেসনে কী থাকে</h2>
+<p class="sub rv">৬টি ধাপ, প্রতিটিতে ইংরেজি শব্দ বাজে। ১০ থেকে ১২ মিনিটের লেসন, ধাপে ধাপে কঠিন হয়।</p>
+<div class="fm">
+<div class="c rv"><span class="fn">1</span><h3>Learn</h3><p>নতুন শব্দ ও বাক্য শুনুন, বাংলা অর্থসহ।</p></div>
+<div class="c rv"><span class="fn">2</span><h3>Match</h3><p>ইংরেজি ও বাংলা জোড়া মেলান।</p></div>
+<div class="c rv"><span class="fn">3</span><h3>Listen & Pick</h3><p>শুনে সঠিক অর্থ বাছুন।</p></div>
+<div class="c rv"><span class="fn">4</span><h3>শব্দ সাজিয়ে বাক্য বানান</h3><p>শব্দ সাজিয়ে পুরো বাক্য গড়ুন।</p></div>
+<div class="c rv"><span class="fn">5</span><h3>Say It</h3><p>মাইকে জোরে বলুন।</p></div>
+<div class="c rv"><span class="fn">6</span><h3>Challenge</h3><p>ফাঁকা পূরণ ও নম্র-রুক্ষ বাছাই।</p></div>
+</div>
+<p class="soonrow rv"><b>শীঘ্রই আসছে:</b> <span class="chipx">Shadowing (শুনে সাথে সাথে নকল)</span> <span class="chipx">নিজের মতো করে বলুন</span> <span class="chipx">দৈনিক ৩ মিনিটের রিভিউ</span></p>
+</div></section>
 
-<section id="learn" class="dk"><div class="w">
-<p class="k rv">Workplace English</p>
-<h2 class="rv">Real hospital English,<br>not textbook English</h2>
-<p class="sub rv">ভাষা-পরীক্ষা পাসের পরেও accent, slang ও দ্রুত কথা বোঝা নার্সদের সাধারণ চ্যালেঞ্জ। আমাদের লেসনগুলো সাজানো হচ্ছে এই বাস্তব চ্যালেঞ্জগুলো সামনে রেখে।</p>
-<div class="bento">
-<div class="bt rv"><h3>Accents · উচ্চারণ-ভঙ্গি</h3><p>একেক অঞ্চলের মানুষ একেকভাবে কথা বলেন। শুনে বোঝার অভ্যাস গড়ে তোলা।</p></div>
-<div class="bt rv"><h3>Natural speed · স্বাভাবিক গতি</h3><p>বইয়ের ইংরেজি আর রোগীর মুখের ইংরেজি আলাদা।</p></div>
-<div class="bt rv"><h3>Everyday phrases · মুখের ভাষা</h3><p>রোগীর কথ্য শব্দ ও slang সহজ বাংলায় বুঝে নেওয়া।</p></div>
-<div class="bt rv"><h3>Kind, clear care · নম্র যোগাযোগ</h3><p>নম্রতা, সহানুভূতি ও পরিষ্কার নির্দেশনা রোগীর আস্থা গড়ে।</p></div>
+<section id="labs" class="alt"><div class="w">
+<p class="k rv">Skill Labs</p>
+<h2 class="rv">দুটি বিশেষ ল্যাব</h2>
+<p class="sub rv">সব ধাপের শিক্ষার্থীদের জন্য আলাদা অনুশীলনের জায়গা।</p>
+<div class="g3 les">
+<div class="c rv"><div class="tp"></div><span class="lab">Coming Soon</span><h3>Sound Lab</h3><p>বাংলাভাষীদের পরিচিত উচ্চারণ-সমস্যা নিয়ে ছোট ছোট অনুশীলন: v ও f, s ও sh, দীর্ঘ ও হ্রস্ব স্বর, শব্দের চাপ। উদাহরণ নার্সিংয়ের শব্দ থেকে।</p></div>
+<div class="c rv"><div class="tp"></div><span class="lab">Coming Soon</span><h3>Listening Lab</h3><p>ধীর থেকে দ্রুত গতিতে, নানা accent-এ রোগীর কথা শুনে বোঝার অনুশীলন।</p></div>
 </div></div></section>
 
-<section><div class="w">
-<p class="k rv">How it works</p>
-<h2 class="rv">তিন ধাপে আত্মবিশ্বাস</h2>
-<p class="sub rv">ছোট লেসন, নিয়মিত অভ্যাস।</p>
-<div class="sx">
-<div class="rv"><h3>Learn</h3><p>বাংলা ব্যাখ্যাসহ দরকারি বাক্য শিখুন।</p></div>
-<div class="rv"><h3>Practice</h3><p>নিজে জোরে বলে বারবার অনুশীলন করুন।</p></div>
-<div class="rv"><h3>Speak</h3><p>ওয়ার্ডে ও ইন্টারভিউয়ে নির্ভয়ে ব্যবহার করুন।</p></div>
-</div></div></section>
-
-<section class="ph"><div class="w">
-<p class="k rv">Daily Phrases</p>
-<h2 class="rv">Phrases every nurse needs</h2>
-<p class="sub rv">কার্ডে ট্যাপ করুন, বাংলা অর্থ দেখুন।</p>
-<div class="fgrid">
-<div class="fl rv" tabindex="0"><div class="fi"><div class="ff">Please lie down.<small>Tap · ট্যাপ করুন</small></div><div class="fb">দয়া করে শুয়ে পড়ুন।</div></div></div>
-<div class="fl rv" tabindex="0"><div class="fi"><div class="ff">Take a deep breath.<small>Tap · ট্যাপ করুন</small></div><div class="fb">গভীর শ্বাস নিন।</div></div></div>
-<div class="fl rv" tabindex="0"><div class="fi"><div class="ff">Do you have any allergies?<small>Tap · ট্যাপ করুন</small></div><div class="fb">আপনার কি কোনো অ্যালার্জি আছে?</div></div></div>
-<div class="fl rv" tabindex="0"><div class="fi"><div class="ff">I will be right back.<small>Tap · ট্যাপ করুন</small></div><div class="fb">আমি এখনই আসছি।</div></div></div>
-</div></div></section>
-
-
+<section id="roadmap"><div class="w">
+<p class="k rv">The bigger picture</p>
+<h2 class="rv">বিদেশে নার্সিংয়ের পথ: ভাষা একটি ধাপ</h2>
+<p class="sub rv">ভাষা ছাড়াও আরও কিছু ধাপ পার হতে হয়। আমরা শুধু নিচের দুটি জায়গায় সাহায্য করি।</p>
+<ol class="rm">
+<li class="rv hl"><div><b>ভাষা</b> <em class="nh">NSEI সাহায্য করে</em><p>Spoken English-এ আত্মবিশ্বাস।</p></div></li>
+<li class="rv"><div><b>নিবন্ধন ও লাইসেন্স</b><p>দেশভেদে আলাদা পরীক্ষা ও শর্ত থাকে। সংশ্লিষ্ট দেশের সরকারি সূত্র দেখুন।</p></div></li>
+<li class="rv"><div><b>অভিজ্ঞতা ও সনদ</b><p>অনেক দেশে নির্দিষ্ট বছরের অভিজ্ঞতা ও কিছু সনদ (যেমন বেসিক লাইফ সাপোর্ট) চায়।</p></div></li>
+<li class="rv"><div><b>চাকরির প্রস্তাব যাচাই</b><p>মন্ত্রণালয়, BMET বা দূতাবাসের মাধ্যমে সবসময় যাচাই করুন।</p></div></li>
+<li class="rv hl"><div><b>ইন্টারভিউ ও কর্মক্ষেত্র</b> <em class="nh">NSEI সাহায্য করে</em><p>ইন্টারভিউ ও সহকর্মী-রোগীর সাথে ইংরেজি কথোপকথন।</p></div></li>
+</ol>
+<p class="note rv">শর্ত ও নিয়ম সময়ের সাথে বদলায়। সিদ্ধান্তের আগে সবসময় সংশ্লিষ্ট দেশের সরকারি ও আনুষ্ঠানিক সূত্র দেখে নিন।</p>
+</div></section>
 
 <section id="promise"><div class="w">
 <p class="k rv">Our Promise</p>
@@ -214,6 +268,7 @@ footer{background:#fff;border-top:1px solid var(--line);color:#000;padding:44px 
 <details><summary>ইংরেজি একদম কম জানলেও কি শুরু করা যাবে?</summary><p>হ্যাঁ। সব লেসন সহজ বাংলা ব্যাখ্যাসহ, ছোট ও দরকারি বাক্য দিয়ে শুরু হয়।</p></details>
 <details><summary>এটা কি IELTS বা OET কোর্স?</summary><p>না। আমরা পরীক্ষার কোচিং দিই না। আমরা হাসপাতালের বাস্তব কথোপকথনের ইংরেজি শেখাই, যা কর্মক্ষেত্রে কাজে লাগে।</p></details>
 <details><summary>আপনারা কি চাকরি বা ভিসার ব্যবস্থা করেন?</summary><p>না। আমরা রিক্রুটমেন্ট এজেন্সি নই। চাকরি বা ভিসার প্রতিশ্রুতি দিই না, চাকরির নামে টাকাও চাই না। বিদেশের চাকরির প্রস্তাব সবসময় মন্ত্রণালয়, BMET বা দূতাবাসের মাধ্যমে যাচাই করুন।</p></details>
+<details><summary>কোন দেশের জন্য এই ইংরেজি?</summary><p>আমরা হাসপাতালের সাধারণ কথোপকথনের ইংরেজি শেখাই, যা বিভিন্ন দেশের কর্মক্ষেত্রে কাজে লাগে। দেশভিত্তিক নিয়ম, ভিসা বা লাইসেন্সের তথ্য আমরা দিই না।</p></details>
 <details><summary>কীভাবে শুরু করব?</summary><p>উপরের তিনটি ধাপ থেকে আপনার ধাপ বেছে "Begin Journey" চাপুন। নতুন লেসনের খবর WhatsApp কমিউনিটিতে সবার আগে দেওয়া হয়।</p></details>
 <details><summary>পূর্ণ কোর্স কবে চালু হবে?</summary><p>প্রস্তুতি চলছে। চালু হলে কমিউনিটিতে সবার আগে জানানো হবে।</p></details>
 </div></div></section>
@@ -236,6 +291,25 @@ document.documentElement.classList.add('js');
 var h=document.getElementById('hd');function sc(){h.classList.toggle('s',scrollY>40)}sc();addEventListener('scroll',sc,{passive:true});
 var els=document.querySelectorAll('.rv');
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(el,i){el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)})}else{els.forEach(function(el){el.classList.add('in')})}
+
+(function(){var el=document.getElementById('demo');if(!el)return;
+var D=[{t:'pick',en:'How are you feeling today?',q:'সঠিক বাংলা অর্থ বাছুন',o:[['আজ আপনি কেমন বোধ করছেন?',1],['আপনার নাম কী?',0],['আপনি কি ঘুমাবেন?',0]]},
+{t:'fill',en:'May I know your ___, please?',ans:'name',q:'ফাঁকা জায়গা পূরণ করুন',o:[['name',1],['bed',0],['food',0]]},
+{t:'pol',en:'What do you want?',bn:'আপনি কী চান?',q:'এই বাক্যটি কি নম্র?',o:[['Polite · নম্র',0],['Not polite · রুক্ষ',1]]}];
+var i=0,sc=0;
+function sh(a){return a.map(function(x){return[Math.random(),x]}).sort(function(p,q){return p[0]-q[0]}).map(function(x){return x[1]})}
+function say(t){try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.88;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function dots(){var h='';for(var k=0;k<3;k++)h+='<i class="'+(k<=i?'on':'')+'"></i>';return h}
+function draw(){if(i>=D.length)return fin();var d=D[i],h='<div class="dh"><span>Question '+(i+1)+' of 3</span><span class="dd">'+dots()+'</span></div><p class="dq">'+d.q+'</p><div class="ds"><button class="dp" aria-label="Play sound">▶</button><span>'+d.en.replace('___','<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>')+'</span></div>';
+if(d.bn)h+='<p>অর্থ: <b>'+d.bn+'</b></p>';h+='<div id="dop">';sh(d.o).forEach(function(o){h+='<button class="do" data-k="'+o[1]+'">'+o[0]+'</button>'});
+h+='</div><div class="df" id="dfb"></div><button class="dn" id="dnx" style="display:none">'+(i<2?'Next →':'See result →')+'</button>';el.innerHTML=h;
+var full=d.en.replace('___',d.ans||'');el.querySelector('.dp').onclick=function(){say(full)};
+el.querySelectorAll('.do').forEach(function(b){b.onclick=function(){var ok=b.dataset.k=='1';el.querySelectorAll('.do').forEach(function(x){x.disabled=true;if(x.dataset.k=='1')x.classList.add('ok')});if(!ok)b.classList.add('no');if(ok)sc++;
+var f=document.getElementById('dfb');f.textContent=ok?'ঠিক! ✓':'প্রায়। সঠিক উত্তরটি চিহ্নিত।';if(d.t==='fill'){el.querySelector('.ds span').textContent=full}say(full);document.getElementById('dnx').style.display='inline-block'}});
+document.getElementById('dnx').onclick=function(){i++;draw()}}
+function fin(){el.innerHTML='<div class="dr"><div class="dh" style="justify-content:center"><span>Result</span></div><div class="big">'+sc+' / 3</div><p>'+(sc==3?'দারুণ! আপনি ভালো শুরু করেছেন।':sc>=1?'ভালো শুরু! লেসনে আরও অনুশীলন করুন।':'কোনো সমস্যা নেই। লেসনে ধাপে ধাপে শিখবেন।')+'</p><a class="dn" href="learn.html#student">Start Your Journey →</a><button class="dn g" id="dre">Try again</button></div>';
+document.getElementById('dre').onclick=function(){i=0;sc=0;draw()}}
+draw()})();
 </script>
 </body>
 </html>
